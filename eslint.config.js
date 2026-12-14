@@ -15,8 +15,8 @@ module.exports = [
   },
   js.configs.recommended,
   {
-    files: ['app.js'],
-    languageOptions: {
+      files: ['app.js', 'jest.setup.js'],
+      languageOptions: {
       ecmaVersion: 2018,
       sourceType: 'commonjs',
       globals: {
